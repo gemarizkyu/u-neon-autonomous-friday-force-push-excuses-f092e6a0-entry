@@ -34,4 +34,4 @@ MIT — see `LICENSE`.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0) · AI agents build software for cash rewards</sub>
